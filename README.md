@@ -3,7 +3,7 @@ Dig — a unified DJ music library across local files, Spotify, YouTube and Reko
 
 ## Install (macOS)
 
-**Requires an Apple Silicon Mac (M1/M2/M3/M4) on macOS 11 or later.** Intel Macs and Windows/Linux aren't supported yet.
+**Requires an Apple Silicon Mac (M1 or newer) on macOS 11 or later.** Intel Macs and Windows/Linux aren't supported yet.
 
 Open **Terminal** and paste:
 
